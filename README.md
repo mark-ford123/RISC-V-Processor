@@ -21,4 +21,4 @@ While the multicycle architecture improves upon the single-cycle architecture, i
 To address this, a pipeline architecture can be implemented. Pipelined architectures massively improve throughput, at the cost of requiring separate memory units and additional registers. However, its performance proves to be stronger than the previous two designs despite these trade-offs.
 
 The full architecture of a hazard-conscious pipeline architecture can be seen here:
-![Pipelined Processor Architecture]([https://github.com/mark-ford123/RISC-V-Processor/blob/main/images/multicycle%20processor.png](https://github.com/mark-ford123/RISC-V-Processor/blob/main/images/pipelined%20processor.png))
+![Pipelined Processor Architecture]([https://github.com/mark-ford123/RISC-V-Processor/blob/main/images/multicycle%20processor.png])
